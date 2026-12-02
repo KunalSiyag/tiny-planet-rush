@@ -21,7 +21,7 @@ Drive a little red car around a tiny planet, dodge falling meteors, and survive 
 
 ## Tech
 
-`index.html` runs on three.js (r170 from jsDelivr): HDR image-based lighting, soft shadows, ACES-style neutral tone mapping and bloom, a custom particle shader for fire, smoke and dust, and procedurally generated music and sound effects with the Web Audio API. No build step.
+`index.html` runs on three.js (r170 from jsDelivr): HDR image-based lighting, soft shadows, PBR Neutral tone mapping and bloom, a custom particle shader for fire, smoke and dust, and procedurally generated music and sound effects with the Web Audio API. No build step.
 
 High-quality assets live in `assets/`:
 - **3D models** (GLB): the sports car, crash debris, trees, bushes, rocks and flowers from Kenney's Car Kit and Nature Kit.
